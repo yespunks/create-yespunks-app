@@ -15,7 +15,6 @@ export default function SiteHeader({
   const [open, setOpen] = useState(false);
 
   const nav = [
-    { href: "/", label: "Start", key: "home" },
     { href: "https://api.yespunks.xyz", label: "API", key: "api", external: true },
     { href: "https://github.com/yespunks", label: "GitHub", key: "github", external: true },
   ] as const;
