@@ -148,23 +148,6 @@ Projects are evaluated based on:
 - technical execution
 - contribution to the ecosystem
 
----
-
-# Ecosystem
-
-```
-yespunks.xyz
-api.yespunks.xyz
-
-github.com/yespunks
-├ yespunks-starter
-└ create-yespunks-app
-```
-
-This is how **open builder ecosystems begin**.
-
----
-
 
 # Links
 
