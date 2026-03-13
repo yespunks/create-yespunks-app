@@ -1,0 +1,56 @@
+[00:04:48.188] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/client/components/builtin/global-not-found'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.200] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.212] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.227] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.274] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/client/components/builtin/global-not-found'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.284] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.300] Server  ERROR   ⨯ Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
+[00:04:48.317] Server  ERROR   Error: Cannot find module 'next/dist/pages/_error'
+Require stack:
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/on-demand-entry-handler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/dev/hot-reloader-turbopack.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/router-server.js
+- /Users/baydog/collection/YesPunks/github/create-yespunks-app/test-project/node_modules/next/dist/server/lib/start-server.js
